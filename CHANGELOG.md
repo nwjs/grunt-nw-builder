@@ -1,5 +1,17 @@
 # Changelog
 
+## [4.24.0](https://github.com/nwjs/grunt-nw-builder/compare/v4.23.0...v4.24.0) (2026-12-03)
+
+
+### Features
+
+* **deps:** bump the npm group across 1 directory with 3 updates ([#345](https://github.com/nwjs/grunt-nw-builder/issues/345)) ([f8f96c2](https://github.com/nwjs/grunt-nw-builder/commit/f8f96c24fdcfd5391ed99b2327910ace1c0f7df1))
+
+
+### Chores
+
+* **deps:** bump minimatch and eslint ([#342](https://github.com/nwjs/grunt-nw-builder/issues/342)) ([e84ab0f](https://github.com/nwjs/grunt-nw-builder/commit/e84ab0f09c8fe3c35df81214a805803a913f33d9))
+
 ## [4.23.0](https://github.com/nwjs/grunt-nw-builder/compare/v4.22.0...v4.23.0) (2026-11-15)
 
 
