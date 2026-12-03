@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.25.0](https://github.com/nwjs/grunt-nw-builder/compare/v4.24.0...v4.25.0) (2026-12-03)
+
+
+### Features
+
+* **deps-dev:** bump cross-spawn from 7.0.6 to 7.1.2 ([#346](https://github.com/nwjs/grunt-nw-builder/issues/346)) ([748b2b3](https://github.com/nwjs/grunt-nw-builder/commit/748b2b3179b0db56cdfa6a5a85577bc1721e43e4))
+
 ## [4.24.0](https://github.com/nwjs/grunt-nw-builder/compare/v4.23.0...v4.24.0) (2026-12-03)
 
 
