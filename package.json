@@ -42,7 +42,7 @@
     "test": "grunt get && node --test test/test.mjs"
   },
   "dependencies": {
-    "nw-builder": "^4.26.1"
+    "nw-builder": "^4.28.0"
   },
   "peerDependencies": {
     "grunt": "^1.6.1"
@@ -51,8 +51,8 @@
     "@eslint/js": "^10.0.1",
     "eslint": "^10.16.0",
     "eslint-plugin-simple-import-sort": "^14.0.0",
-    "globals": "^17.14.0",
-    "prettier": "^3.10.1",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2",
     "selenium-webdriver": "^4.54.0"
   },
   "devEngines": {
