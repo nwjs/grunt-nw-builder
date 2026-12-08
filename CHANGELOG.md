@@ -1,5 +1,23 @@
 # Changelog
 
+## [4.25.0](https://github.com/nwjs/grunt-nw-builder/compare/v4.24.0...v4.25.0) (2026-12-08)
+
+
+### Features
+
+* **deps-dev:** bump cross-spawn from 7.0.6 to 7.1.2 ([#346](https://github.com/nwjs/grunt-nw-builder/issues/346)) ([748b2b3](https://github.com/nwjs/grunt-nw-builder/commit/748b2b3179b0db56cdfa6a5a85577bc1721e43e4))
+* **deps:** bump the npm group with 3 updates ([#349](https://github.com/nwjs/grunt-nw-builder/issues/349)) ([0a54810](https://github.com/nwjs/grunt-nw-builder/commit/0a54810e8e5557633beb6f65a9e14c575d1dcfbf))
+
+
+### Bug Fixes
+
+* **deps:** bump minimatch ([#350](https://github.com/nwjs/grunt-nw-builder/issues/350)) ([5141ceb](https://github.com/nwjs/grunt-nw-builder/commit/5141ceb1a045eed8a79276ff3a406a977fb2bfcd))
+
+
+### Chores
+
+* **deps:** bump actions/setup-node from 7.1.0 to 7.2.0 in /.github/workflows in the gha group ([#348](https://github.com/nwjs/grunt-nw-builder/issues/348)) ([2b5133f](https://github.com/nwjs/grunt-nw-builder/commit/2b5133f0f10d44e3e8ca520285a92b00a46eb6c3))
+
 ## [4.24.0](https://github.com/nwjs/grunt-nw-builder/compare/v4.23.0...v4.24.0) (2026-12-03)
 
 
