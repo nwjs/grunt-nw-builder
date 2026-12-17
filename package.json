@@ -53,7 +53,7 @@
     "eslint-plugin-simple-import-sort": "^14.0.0",
     "globals": "^17.15.0",
     "prettier": "^3.10.2",
-    "selenium-webdriver": "^4.54.0"
+    "selenium-webdriver": "^4.55.0"
   },
   "devEngines": {
     "runtime": {
