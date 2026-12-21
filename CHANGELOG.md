@@ -1,5 +1,19 @@
 # Changelog
 
+## [4.25.1](https://github.com/nwjs/grunt-nw-builder/compare/v4.25.0...v4.25.1) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.2 in /.github/workflows in the gha group ([#351](https://github.com/nwjs/grunt-nw-builder/issues/351)) ([3802e31](https://github.com/nwjs/grunt-nw-builder/commit/3802e313916dd17089d68cc7a2caefab5f4dab9b))
+
+
+### Chores
+
+* **deps:** bump googleapis/release-please-action from 5.0.2 to 5.0.4 in /.github/workflows in the gha group ([#354](https://github.com/nwjs/grunt-nw-builder/issues/354)) ([9c537ae](https://github.com/nwjs/grunt-nw-builder/commit/9c537aef46cba159c5b9eee1cb14b4e1e7284a84))
+* **deps:** bump selenium-webdriver from 4.54.0 to 4.55.0 in the npm group ([#352](https://github.com/nwjs/grunt-nw-builder/issues/352)) ([24e931e](https://github.com/nwjs/grunt-nw-builder/commit/24e931ec78acdcf18aedf74282eff9d4b431837e))
+* **deps:** bump the npm group with 2 updates ([#355](https://github.com/nwjs/grunt-nw-builder/issues/355)) ([1cce2d9](https://github.com/nwjs/grunt-nw-builder/commit/1cce2d9cd95c983b017cc837b968509acadb85dc))
+
 ## [4.25.0](https://github.com/nwjs/grunt-nw-builder/compare/v4.24.0...v4.25.0) (2026-12-08)
 
 
