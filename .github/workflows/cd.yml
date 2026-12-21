@@ -19,7 +19,7 @@ jobs:
           fetch-depth: 0
 
       - id: release
-        uses: googleapis/release-please-action@v5.0.2
+        uses: googleapis/release-please-action@v5.0.4
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           config-file: .github/release-please/config.json
